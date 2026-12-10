@@ -42,7 +42,7 @@ const PolicyRuleSchema = z.object({
   id: z.string().min(1),
   match: z.object({
     tool: z.union([z.string().min(1), z.array(z.string().min(1)).min(1)]),
-    args: z.record(ArgPredicateSchema).optional(),
+    args: z.record(z.string(), ArgPredicateSchema).optional(),
   }),
   decision: PolicyDecisionSchema,
   graceSeconds: z.number().positive().optional(),
