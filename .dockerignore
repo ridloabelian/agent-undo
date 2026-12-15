@@ -1,0 +1,12 @@
+.git
+.gitignore
+.github
+.agent-undo
+coverage
+dist
+node_modules
+*.db
+*.db-wal
+*.db-shm
+*.tsbuildinfo
+.DS_Store
