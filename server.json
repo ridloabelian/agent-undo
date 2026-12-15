@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ridloabelian/agent-undo",
+  "title": "agent-undo",
+  "description": "Transactional firewall, MCP proxy, and grace-window undo safety layer for AI agents.",
+  "websiteUrl": "https://github.com/ridloabelian/agent-undo#readme",
+  "repository": {
+    "url": "https://github.com/ridloabelian/agent-undo",
+    "source": "github",
+    "id": "1466089668"
+  },
+  "version": "0.1.0"
+}
