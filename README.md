@@ -1,5 +1,7 @@
 # agent-undo
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ridloabelian-agent-undo-fcfa740d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ridloabelian-agent-undo-fcfa740d)
+
 > Open-source transactional firewall, MCP proxy, and undo/grace-period safety layer that sits between AI agents and external tools/APIs.
 
 `agent-undo` prevents irreversible AI agent mistakes before—and after—they happen. It intercepts every tool call via an MCP proxy (stdio or HTTP) or TypeScript SDK middleware, evaluates deterministic YAML/JSON policies and spend/mutation budgets, renders human-readable dry-run diffs, holds risky actions inside a cancelable grace window or approval gate, captures pre-execution snapshots for compensating rollbacks, and writes an immutable SHA-256 hash-chained audit log in local SQLite.
